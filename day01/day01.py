@@ -1,6 +1,6 @@
 """Day 01 https://adventofcode.com/2025/day/1"""
 
-import readfile2026
+import readfile
 from collections import Counter
 
 
@@ -27,7 +27,7 @@ def solve_day01_part1(testing=False):
     Day 01 solver for part 1
     :param testing: bool
     """
-    reading = readfile2026.Readfile2026('01_part1', testing)
+    reading = readfile.Readfile('01_part1', testing)
     lines = reading.readfile()
     result_part1 = 1
     three_most_common = sort_lines_by_frequency(lines, 'desc')
@@ -43,7 +43,7 @@ def solve_day01_part2(testing=False):
     Day 01 solver for part 2
     :param testing: bool
     """
-    reading = readfile2026.Readfile2026('01_part2', testing)
+    reading = readfile.Readfile('01_part2', testing)
     lines = reading.readfile()
     result_part2 = 1
     three_least_common = sort_lines_by_frequency(lines, 'asc')

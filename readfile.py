@@ -1,7 +1,7 @@
 from os.path import dirname
 
 
-class Readfile2026:
+class Readfile:
     def __init__(self, day, test=False):
         self.day = day
         self.test = test
