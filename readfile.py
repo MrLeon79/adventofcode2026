@@ -14,3 +14,7 @@ class Readfile:
     def readfile(self, separator='\n'):
         with open(file=self.filepath, mode='r', encoding="utf-8") as f:
             return f.read().split(separator)
+
+    def readline_in_file(self):
+        with open(file=self.filepath, mode='r', encoding="utf-8") as f:
+            return f.readline()

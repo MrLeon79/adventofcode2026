@@ -1,4 +1,4 @@
-"""Day 01 https://adventofcode.com/2025/day/1"""
+"""Day 01 https://adventofcode.com/2026/day/1"""
 
 import readfile
 from collections import Counter
