@@ -1,8 +1,6 @@
 """Day 04 https://adventofcode.com/2026/day/4"""
 import readfile
-from itertools import combinations
 from collections import Counter
-import re
 
 
 def day_04_count_part1(listtosolve):
